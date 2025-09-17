@@ -1,1 +1,1 @@
-Welcome to the Ticketing-Website_BE wiki!
+<이슈 발견 - 원인 파악 - 문제 해결>을 주로 기록하는 페이지입니다. 
